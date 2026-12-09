@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project View — Jibrilian Wulsa Ariswanto</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a458115b3fb9f7eb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#EEF0FF',
+        'on-primary-soft': '#191B23',
+        'secondary': '#495C95',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#0F766E',
+        'on-tertiary': '#FFFFFF',
+        'background': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'surface-2': '#F3F5FA',
+        'ink': '#181A20',
+        'ink-2': '#5C606B',
+        'line': '#E1E4EC',
+        'inverse': '#191B23',
+        'on-inverse': '#FFFFFF',
+        'success': '#138841',
+        'warning': '#A86800',
+        'danger': '#D32F34',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        '4xl': '96px',
+      },
+      fontFamily: {
+        'display': ['"Figtree"', 'sans-serif'],
+        'headline': ['"Figtree"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-ink font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Nav Bar -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-line">
+      <div class="max-w-6xl mx-auto px-lg md:px-xl h-20 flex items-center justify-between gap-md">
+        <a href="../home/Home.html" class="inline-flex items-center gap-sm font-headline text-title-lg text-ink">
+          <span class="w-3 h-3 rounded-full bg-primary inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="title-lg">Jibrilian</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-xs">
+          <a href="../home/Home.html" class="px-md py-2 rounded-full text-ink-2 hover:text-ink hover:bg-surface-2 font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../works/Works.html" aria-current="page" class="px-md py-2 rounded-full bg-primary-soft text-on-primary-soft font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Works</span>
+          </a>
+          <a href="../contact/Contact.html" class="px-md py-2 rounded-full text-ink-2 hover:text-ink hover:bg-surface-2 font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm px-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Hire Me</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface border border-line text-ink transition-colors duration-state-change hover:bg-surface-2">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-line bg-surface px-lg py-md">
+        <nav aria-label="Mobile Primary" class="flex flex-col gap-xs">
+          <a href="../home/Home.html" class="px-md py-2.5 rounded-full text-ink-2 hover:text-ink hover:bg-surface-2 font-label text-label-lg">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../works/Works.html" aria-current="page" class="px-md py-2.5 rounded-full bg-primary-soft text-on-primary-soft font-label text-label-lg">
+            <span data-design-text-token="label-lg">Works</span>
+          </a>
+          <a href="../contact/Contact.html" class="px-md py-2.5 rounded-full text-ink-2 hover:text-ink hover:bg-surface-2 font-label text-label-lg">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+          <a href="../contact/Contact.html" class="mt-sm inline-flex items-center justify-center px-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Hire Me</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Detail Header — wide cover image above -->
+      <section class="max-w-6xl mx-auto px-lg md:px-xl pt-2xl pb-2xl">
+        <div class="flex flex-col gap-xl">
+          <div class="aspect-[16/9] w-full rounded-xl overflow-hidden bg-surface-2 border border-line">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUHIh-foUMucacsXSRoiX03-oyOGqcAHxpbZ-qRj6whjG8txB3DGjmuZ7OXM4wZ1a_j_dsDBnhMDvYnk1B7c8iKzv1ur1rRb0XT5wRaaN1yXy1vCosY2odIruIM9Y9hiQ_RmIxGTm-0Xt-SCNnID53x26-ZIT22iwlGApW-YxZ5lbaQTnhQrpDGiiyhb_L0EFP7777PJuGys57AT25HPyR2o3oC3qKs9bUtmpSt3gXbeiwGUuz4tn41A" alt="EduPortal School Management System principal dashboard" class="w-full h-full object-cover object-top" data-stitch-original-src="3655fc871f138a5e===../../uploads/screenshot-from-2026-08-26-21-50-33-f7e46e.png">
+          </div>
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-xl pb-xl border-b border-line">
+            <div class="flex flex-col gap-sm max-w-2xl">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-ink text-balance">EduPortal — School Management System</h1>
+              <p class="font-body text-body-lg text-ink-2 text-pretty" data-design-text-token="body-lg">Full-Stack TALL Application &amp; RBAC Architecture</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-lg">
+              <!-- 3 counts -->
+              <div class="grid grid-cols-3 gap-lg pr-md">
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-ink tabular-nums" data-design-text-token="headline-md">5</span>
+                  <span class="font-body text-body-sm text-ink-2" data-design-text-token="body-sm">Months</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">TALL</span>
+                  <span class="font-body text-body-sm text-ink-2" data-design-text-token="body-sm">Stack</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">RBAC</span>
+                  <span class="font-body text-body-sm text-ink-2" data-design-text-token="body-sm">Security</span>
+                </div>
+              </div>
+
+              <!-- COMPONENT: button-primary -->
+              <a href="../works/Works.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Back to Works</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Property List & 3. Prose Block -->
+      <section class="max-w-6xl mx-auto px-lg md:px-xl pb-3xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+
+          <!-- 2. Property List — three properties -->
+          <aside class="lg:col-span-4 bg-surface-2 rounded-lg p-xl flex flex-col gap-lg">
+            <h2 class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">Project Specifications</h2>
+            <dl class="flex flex-col gap-md divide-y divide-line">
+              <div class="flex flex-col gap-xs pt-0">
+                <dt class="font-label text-label-md text-ink-2" data-design-text-token="label-md">Client</dt>
+                <dd class="font-body text-body-md text-ink" data-design-text-token="body-md">PT Khansa Madina Jaya</dd>
+              </div>
+              <div class="flex flex-col gap-xs pt-md">
+                <dt class="font-label text-label-md text-ink-2" data-design-text-token="label-md">Tech Stack</dt>
+                <dd class="font-body text-body-md text-ink" data-design-text-token="body-md">Laravel, Livewire 3, Alpine.js, Tailwind CSS, PostgreSQL</dd>
+              </div>
+              <div class="flex flex-col gap-xs pt-md">
+                <dt class="font-label text-label-md text-ink-2" data-design-text-token="label-md">Timeline</dt>
+                <dd class="font-body text-body-md text-ink" data-design-text-token="body-md">March — July 2026</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <!-- 3. Prose Block — 2 sections + 3 points -->
+          <div class="lg:col-span-8 flex flex-col gap-2xl">
+            <article class="flex flex-col gap-sm">
+              <h2 class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">The Brief</h2>
+              <p class="font-body text-body-lg text-ink-2 text-pretty max-w-prose" data-design-text-token="body-lg">
+                PT Khansa Madina Jaya needed an end-to-end school management platform capable of handling sensitive student, teacher, class, and tuition (SPP) records with strict permission boundaries and real-time administrative visibility.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-sm">
+              <h2 class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">The Outcome</h2>
+              <p class="font-body text-body-lg text-ink-2 text-pretty max-w-prose" data-design-text-token="body-lg">
+                I built the application from requirements analysis to deployment on the TALL stack, implementing Role-Based Access Control (RBAC), full CRUD administrative modules, and a reactive principal dashboard with multi-level filtering.
+              </p>
+            </article>
+
+            <ul class="flex flex-col gap-md pt-md border-t border-line">
+              <li class="flex items-center gap-md">
+                <span class="w-8 h-8 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]">check</span>
+                </span>
+                <span class="font-body text-body-md text-ink" data-design-text-token="body-md">Role-Based Access Control (RBAC) restricting navigation, views, and actions</span>
+              </li>
+              <li class="flex items-center gap-md">
+                <span class="w-8 h-8 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]">check</span>
+                </span>
+                <span class="font-body text-body-md text-ink" data-design-text-token="body-md">Full CRUD modules for student, teacher, class, and SPP tuition tracking</span>
+              </li>
+              <li class="flex items-center gap-md">
+                <span class="w-8 h-8 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]">check</span>
+                </span>
+                <span class="font-body text-body-md text-ink" data-design-text-token="body-md">Real-time reactive statistics dashboard with adaptive sidebar navigation</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. Product Screenshots — Additional EduPortal Views -->
+      <section class="max-w-6xl mx-auto px-lg md:px-xl pb-3xl">
+        <div class="flex flex-col gap-xl pt-2xl border-t border-line">
+          <div class="max-w-2xl flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink" data-design-text-token="headline-lg">Inside the System</h2>
+            <p class="font-body text-body-lg text-ink-2 text-pretty" data-design-text-token="body-lg">Key academic and administrative modules built for teachers, staff, and school principals.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+            <figure class="bg-surface border border-line rounded-lg overflow-hidden flex flex-col h-full">
+              <div class="aspect-[16/10] w-full bg-surface-2 overflow-hidden border-b border-line">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrfJesR1ND_LMBOHwN4Ry0DzKVvhYoCmYBRe-ViLItGstoBRCigFWeTAx_7UAjPIDy0uPgT_eP8Et05qL7fmIXWEnAXVZtrhdjPC2mPxjjG5-2S366917gyLzLBdD9JNqBpJNaCRl0IJsNsVrmUt5FYQ3ZV0sl0X-1l6ULgMS6czqWhsOat0W2L8ls6P_ouLgZHn4b90gpp2JDY6CZmALd-9lZZkhYdrA5a-yy8SFqgxwDqrkhf8-CaFU" alt="EduPortal Student Grading and Assessment module with PDF and Excel export" class="w-full h-full object-cover object-top" data-stitch-original-src="54ba2d810bebaff6===../../uploads/screenshot-from-2026-12-09-21-01-16-22d124.png">
+              </div>
+              <figcaption class="p-lg flex flex-col gap-xs flex-1">
+                <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Student Grading &amp; Reports</h3>
+                <p class="font-body text-body-sm text-ink-2 text-pretty" data-design-text-token="body-sm">Multi-filter assessment tracking with input progress bars and one-click PDF and Excel exports.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface border border-line rounded-lg overflow-hidden flex flex-col h-full">
+              <div class="aspect-[16/10] w-full bg-surface-2 overflow-hidden border-b border-line">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdP4hxAMMMsQ_c-j_7MqQ2jY0ZaVP0vhE_JJTzrOEhAmlh99k-PnwuBlvCQS5RiF739prsd5v6b8HUiIPxLMzJCKWen84PY7y-D8DSMHzuXuLsWhoYyyOHHVyxN9aZKOemcZEAZlNNiKJ1znpSdkR3HdmSIb9VkHjoF1IO9wAScx7UpAMSIg2oaw6mfkBtqpPq_MnfD9qiCnk0fRl2cGrZtK5tG8rtHtGFtyx-Blifg2xBm7UvOrsMDSo" alt="EduPortal Class Schedule Detail view with day-by-day tabs" class="w-full h-full object-cover object-top" data-stitch-original-src="045fcbbd4bd990ce===../../uploads/screenshot-from-2026-12-09-21-01-33-cf4715.png">
+              </div>
+              <figcaption class="p-lg flex flex-col gap-xs flex-1">
+                <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Class Schedule Management</h3>
+                <p class="font-body text-body-sm text-ink-2 text-pretty" data-design-text-token="body-sm">Day-by-day timetable builder linking classes, homeroom rooms, subjects, and teachers.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-surface border border-line rounded-lg overflow-hidden flex flex-col h-full">
+              <div class="aspect-[16/10] w-full bg-surface-2 overflow-hidden border-b border-line">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIGJz-z6V6faAYad7wIvB7RzshJ8HHLNl5bLqOvdsNbFRuUkeRFi5JkhtcZtk2ZB9clVMjwlrZ4tI1HyFEcsDOYodBoVUPR3Z0k5WVB38G7sL3LFjTs4kt-Fmp_lpAVcdN0pcoDsrUmHLPBR8qA6bhW3CBzblMB1f6lSDHMnV182QnAlW6grHx71SP1cBiRLA2rhhUIsUnBlMCsZBP0V-oqnYtvWMztc6iifHDBje1oPSMZEiXH5MjUmU" alt="EduPortal Student Profile and Guardian Records screen" class="w-full h-full object-cover object-top" data-stitch-original-src="20a3026eaf59fb51===../../uploads/screenshot-from-2026-12-09-21-01-42-63e0ee.png">
+              </div>
+              <figcaption class="p-lg flex flex-col gap-xs flex-1">
+                <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Student &amp; Guardian Records</h3>
+                <p class="font-body text-body-sm text-ink-2 text-pretty" data-design-text-token="body-sm">Centralized student profiles with guardian contacts and academic history tracking.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 4. Footer — two link columns -->
+    <footer class="bg-surface-2 border-t border-line py-2xl">
+      <div class="max-w-6xl mx-auto px-lg md:px-xl flex flex-col gap-xl">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-xl max-w-2xl">
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Based In</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-ink-2">
+              <li><span data-design-text-token="body-sm">Yogyakarta, Indonesia</span></li>
+              <li><span data-design-text-token="body-sm">Universitas Gadjah Mada (TRPL)</span></li>
+              <li><span data-design-text-token="body-sm">Open to Remote &amp; On-site</span></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Direct Contact</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-ink-2">
+              <li><a href="mailto:jibrilianwa@gmail.com" class="hover:text-ink" data-design-text-token="body-sm">jibrilianwa@gmail.com</a></li>
+              <li><a href="https://linkedin.com/in/jibrilianwulsa" class="hover:text-ink" data-design-text-token="body-sm">linkedin.com/in/jibrilianwulsa</a></li>
+              <li><a href="../works/Works.html" class="hover:text-ink" data-design-text-token="body-sm">Selected Works</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-lg border-t border-line">
+          <p class="font-body text-body-sm text-ink-2" data-design-text-token="body-sm">2026 Jibrilian Wulsa Ariswanto. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', !isHidden);
+          btn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

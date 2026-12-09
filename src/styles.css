@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563EB;
+  --color-on-primary: #FFFFFF;
+  --color-primary-soft: #EEF0FF;
+  --color-on-primary-soft: #191B23;
+  --color-secondary: #495C95;
+  --color-on-secondary: #FFFFFF;
+  --color-tertiary: #0F766E;
+  --color-on-tertiary: #FFFFFF;
+  --color-background: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F3F5FA;
+  --color-ink: #181A20;
+  --color-ink-2: #5C606B;
+  --color-line: #E1E4EC;
+  --color-inverse: #191B23;
+  --color-on-inverse: #FFFFFF;
+  --color-success: #138841;
+  --color-warning: #A86800;
+  --color-danger: #D32F34;
+
+  --font-display: "Figtree", sans-serif;
+  --font-headline: "Figtree", sans-serif;
+  --font-title: "Figtree", sans-serif;
+  --font-body: "Figtree", sans-serif;
+  --font-label: "Figtree", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+/* Custom typographic utilities matching Stitch design tokens */
+@utility text-display-lg {
+  font-size: 56px;
+  line-height: 62px;
+  letter-spacing: -1.5px;
+  font-weight: 800;
+}
+
+@utility text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 38px;
+  letter-spacing: -0.75px;
+  font-weight: 800;
+}
+
+@utility text-headline-lg {
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: -0.75px;
+  font-weight: 700;
+}
+
+@utility text-headline-lg-mobile {
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+}
+
+@utility text-headline-md {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+
+@utility text-title-lg {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.2px;
+  font-weight: 600;
+}
+
+@utility text-title-md {
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+@utility text-body-lg {
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-body-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-body-sm {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-label-lg {
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+@utility text-label-md {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.1px;
+  font-weight: 600;
+}
+
+@utility text-label-sm {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  font-weight: 500;
+}
+
+/* Custom spacing utilities matching Stitch design tokens */
+@utility p-xs { padding: 4px; }
+@utility p-sm { padding: 8px; }
+@utility p-md { padding: 16px; }
+@utility p-lg { padding: 24px; }
+@utility p-xl { padding: 32px; }
+
+@utility px-md { padding-inline: 16px; }
+@utility px-lg { padding-inline: 24px; }
+@utility px-xl { padding-inline: 32px; }
+
+@utility py-md { padding-block: 16px; }
+@utility py-2xl { padding-block: 48px; }
+@utility py-3xl { padding-block: 64px; }
+@utility py-4xl { padding-block: 96px; }
+
+@utility pt-xs { padding-top: 4px; }
+@utility pt-sm { padding-top: 8px; }
+@utility pt-md { padding-top: 16px; }
+@utility pt-lg { padding-top: 24px; }
+@utility pt-2xl { padding-top: 48px; }
+@utility pt-3xl { padding-top: 64px; }
+@utility pt-4xl { padding-top: 96px; }
+
+@utility pb-lg { padding-bottom: 24px; }
+@utility pb-xl { padding-bottom: 32px; }
+@utility pb-2xl { padding-bottom: 48px; }
+@utility pb-3xl { padding-bottom: 64px; }
+@utility pr-md { padding-right: 16px; }
+
+@utility mt-sm { margin-top: 8px; }
+
+@utility gap-xs { gap: 4px; }
+@utility gap-sm { gap: 8px; }
+@utility gap-md { gap: 16px; }
+@utility gap-lg { gap: 24px; }
+@utility gap-xl { gap: 32px; }
+@utility gap-2xl { gap: 48px; }
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background-color: var(--color-background);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

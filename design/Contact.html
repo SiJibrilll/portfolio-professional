@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Jibrilian Wulsa Ariswanto</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a458115b3fb9f7eb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2563EB',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#EEF0FF',
+        'on-primary-soft': '#191B23',
+        'secondary': '#495C95',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#0F766E',
+        'on-tertiary': '#FFFFFF',
+        'background': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'surface-2': '#F3F5FA',
+        'ink': '#181A20',
+        'ink-2': '#5C606B',
+        'line': '#E1E4EC',
+        'inverse': '#191B23',
+        'on-inverse': '#FFFFFF',
+        'success': '#138841',
+        'warning': '#A86800',
+        'danger': '#D32F34',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        '4xl': '96px',
+      },
+      fontFamily: {
+        'display': ['"Figtree"', 'sans-serif'],
+        'headline': ['"Figtree"', 'sans-serif'],
+        'title': ['"Figtree"', 'sans-serif'],
+        'body': ['"Figtree"', 'sans-serif'],
+        'label': ['"Figtree"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-ink font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Nav Bar -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-line">
+      <div class="max-w-6xl mx-auto px-lg md:px-xl h-20 flex items-center justify-between gap-md">
+        <a href="../home/Home.html" class="inline-flex items-center gap-sm font-headline text-title-lg text-ink">
+          <span class="w-3 h-3 rounded-full bg-primary inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="title-lg">Jibrilian</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-xs">
+          <a href="../home/Home.html" class="px-md py-2 rounded-full text-ink-2 hover:text-ink hover:bg-surface-2 font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../works/Works.html" class="px-md py-2 rounded-full text-ink-2 hover:text-ink hover:bg-surface-2 font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Works</span>
+          </a>
+          <a href="../contact/Contact.html" aria-current="page" class="px-md py-2 rounded-full bg-primary-soft text-on-primary-soft font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="mailto:jibrilianwa@gmail.com" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-sm px-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Hire Me</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface border border-line text-ink transition-colors duration-state-change hover:bg-surface-2">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-line bg-surface px-lg py-md">
+        <nav aria-label="Mobile Primary" class="flex flex-col gap-xs">
+          <a href="../home/Home.html" class="px-md py-2.5 rounded-full text-ink-2 hover:text-ink hover:bg-surface-2 font-label text-label-lg">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../works/Works.html" class="px-md py-2.5 rounded-full text-ink-2 hover:text-ink hover:bg-surface-2 font-label text-label-lg">
+            <span data-design-text-token="label-lg">Works</span>
+          </a>
+          <a href="../contact/Contact.html" aria-current="page" class="px-md py-2.5 rounded-full bg-primary-soft text-on-primary-soft font-label text-label-lg">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+          <a href="mailto:jibrilianwa@gmail.com" class="mt-sm inline-flex items-center justify-center px-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Hire Me</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Hero — direct hire / contact CTAs -->
+      <section class="max-w-6xl mx-auto px-lg md:px-xl pt-3xl pb-2xl">
+        <div class="max-w-3xl flex flex-col gap-lg">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-ink text-balance">Let&#39;s work together</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-ink-2 text-pretty max-w-prose">I&#39;m a Backend &amp; Full-Stack Web Developer based in Yogyakarta, Indonesia—available for engineering roles, freelance builds, and cybersecurity-focused teams.</p>
+          <div class="flex flex-wrap items-center gap-md pt-sm">
+            <a href="mailto:jibrilianwa@gmail.com" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg">Email Me</span>
+            </a>
+            <a href="https://linkedin.com/in/jibrilianwulsa" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm px-lg py-3 rounded-full bg-surface border border-line text-ink font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg">Connect on LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Direct Contact & Hire Options -->
+      <section class="max-w-6xl mx-auto px-lg md:px-xl pb-3xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-2xl items-stretch">
+
+          <!-- Direct Contact Card -->
+          <div class="lg:col-span-5 bg-surface-2 rounded-lg p-xl flex flex-col gap-lg">
+            <div class="flex items-center gap-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrChMQ09ZbQ7qJztI1ikYL3Mq5_yopjzhJEsAdDEA2HheasCTjaLNepKuCDJh2wbNHZelmd6T0TYst9td5wIFpKWa-hMJDGcMFIagzIDcpsGVL3iZA-IUKTsvjOXnulm9ejb2HgQZcWSr3uqXylIXvN2SQZmf-xT2iKL-dCuVt6KBGRKCHX9Ke77qJbRXZ2iQ6NlLX8UnfVc8mYeXzKD-fz0nrVQIiU_QJDs7yoXgLH7_ZMFfYCHrfiZuKU" alt="Jibrilian Wulsa Ariswanto" class="w-14 h-14 rounded-full object-cover object-top border border-line shrink-0" data-stitch-original-src="473b615ca25d2603===../../uploads/whatsapp-image-2026-12-09-at-7-55-01-pm-3dcb7f.jpg">
+              <div class="flex flex-col">
+                <h2 class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">Contact Details</h2>
+                <p class="font-body text-body-sm text-ink-2" data-design-text-token="body-sm">Jibrilian Wulsa Ariswanto</p>
+              </div>
+            </div>
+            <dl class="flex flex-col gap-lg divide-y divide-line">
+              <div class="flex items-start gap-md pt-0">
+                <span class="w-10 h-10 rounded-full bg-surface border border-line flex items-center justify-center shrink-0 text-ink">
+                  <span class="material-symbols-outlined text-[20px]">location_on</span>
+                </span>
+                <div class="flex flex-col gap-xs min-w-0">
+                  <dt class="font-label text-label-md text-ink-2" data-design-text-token="label-md">Location</dt>
+                  <dd class="font-body text-body-md text-ink" data-design-text-token="body-md">Yogyakarta, Indonesia (Open to Remote)</dd>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-md pt-lg">
+                <span class="w-10 h-10 rounded-full bg-surface border border-line flex items-center justify-center shrink-0 text-ink">
+                  <span class="material-symbols-outlined text-[20px]">link</span>
+                </span>
+                <div class="flex flex-col gap-xs min-w-0">
+                  <dt class="font-label text-label-md text-ink-2" data-design-text-token="label-md">LinkedIn</dt>
+                  <dd class="font-body text-body-md text-ink break-all" data-design-text-token="body-md">
+                    <a href="https://linkedin.com/in/jibrilianwulsa" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-4">linkedin.com/in/jibrilianwulsa</a>
+                  </dd>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-md pt-lg">
+                <span class="w-10 h-10 rounded-full bg-surface border border-line flex items-center justify-center shrink-0 text-ink">
+                  <span class="material-symbols-outlined text-[20px]">mail</span>
+                </span>
+                <div class="flex flex-col gap-xs min-w-0">
+                  <dt class="font-label text-label-md text-ink-2" data-design-text-token="label-md">Direct Email</dt>
+                  <dd class="font-body text-body-md text-ink break-all" data-design-text-token="body-md">
+                    <a href="mailto:jibrilianwa@gmail.com" class="hover:underline underline-offset-4">jibrilianwa@gmail.com</a>
+                  </dd>
+                </div>
+              </div>
+            </dl>
+
+            <div class="mt-auto pt-md">
+              <button id="copy-email-btn" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-sm px-lg py-3 rounded-full bg-surface border border-line text-ink font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-[18px]">content_copy</span>
+                <span id="copy-email-label" data-design-text-token="label-lg">Copy Email Address</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Hire Me Card -->
+          <div class="lg:col-span-7 bg-surface border border-line rounded-lg p-xl flex flex-col gap-lg">
+            <div class="flex flex-col gap-xs">
+              <h2 class="font-headline text-headline-md text-ink" data-design-text-token="headline-md">Let&#39;s work together!</h2>
+              <p class="font-body text-body-md text-ink-2 text-pretty" data-design-text-token="body-md">Whether you&#39;re looking to hire for your team or have a project in mind, I&#39;d love to hear from you.</p>
+            </div>
+
+            <div class="flex flex-col gap-md divide-y divide-line">
+              <div class="flex items-start gap-md pt-0">
+                <span class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]">code</span>
+                </span>
+                <div class="flex flex-col gap-xs">
+                  <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Joining Your Engineering Team</h3>
+                  <p class="font-body text-body-sm text-ink-2 text-pretty" data-design-text-token="body-sm">Open to full-time, part-time, or internship roles building reliable web apps with PHP, Laravel, Livewire, JavaScript, and PostgreSQL/MySQL.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-md pt-md">
+                <span class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]">bolt</span>
+                </span>
+                <div class="flex flex-col gap-xs">
+                  <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Building Custom Web Systems</h3>
+                  <p class="font-body text-body-sm text-ink-2 text-pretty" data-design-text-token="body-sm">Happy to help you ship admin portals, POS &amp; inventory tools, interactive JavaScript frontends, or clean REST APIs tailored to how your business works.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-md pt-md">
+                <span class="w-10 h-10 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]">shield_lock</span>
+                </span>
+                <div class="flex flex-col gap-xs">
+                  <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Security &amp; Access Control</h3>
+                  <p class="font-body text-body-sm text-ink-2 text-pretty" data-design-text-token="body-sm">Need safer user permissions? I can set up Role-Based Access Control, audit logging, and secure backend workflows.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-auto pt-md flex flex-wrap items-center gap-md">
+              <a href="mailto:jibrilianwa@gmail.com?subject=Let%27s%20Work%20Together%20%E2%80%94%20Jibrilian%20Wulsa" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Send Me an Email</span>
+              </a>
+              <a href="https://linkedin.com/in/jibrilianwulsa" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm px-lg py-3 rounded-full bg-surface border border-line text-ink font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Contact Me via LinkedIn</span>
+              </a>
+              <a href="../works/Works.html" class="inline-flex items-center gap-xs px-sm py-2 font-label text-label-lg text-ink hover:underline underline-offset-4">
+                <span data-design-text-token="label-lg">See My Works</span>
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 3. Footer — two link columns -->
+    <footer class="bg-surface-2 border-t border-line py-2xl">
+      <div class="max-w-6xl mx-auto px-lg md:px-xl flex flex-col gap-xl">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-xl max-w-2xl">
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Based In</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-ink-2">
+              <li><span data-design-text-token="body-sm">Yogyakarta, Indonesia</span></li>
+              <li><span data-design-text-token="body-sm">Universitas Gadjah Mada (TRPL)</span></li>
+              <li><span data-design-text-token="body-sm">Open to Remote &amp; On-site</span></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-ink" data-design-text-token="title-md">Direct Contact</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-ink-2">
+              <li><a href="mailto:jibrilianwa@gmail.com" class="hover:text-ink" data-design-text-token="body-sm">jibrilianwa@gmail.com</a></li>
+              <li><a href="https://linkedin.com/in/jibrilianwulsa" class="hover:text-ink" data-design-text-token="body-sm">linkedin.com/in/jibrilianwulsa</a></li>
+              <li><a href="../works/Works.html" class="hover:text-ink" data-design-text-token="body-sm">Selected Works</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-lg border-t border-line">
+          <p class="font-body text-body-sm text-ink-2" data-design-text-token="body-sm">2026 Jibrilian Wulsa Ariswanto. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', !isHidden);
+          btn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      if (copyBtn && copyLabel) {
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText('jibrilianwa@gmail.com').catch(function () {});
+          }
+          copyLabel.textContent = 'Copied jibrilianwa@gmail.com';
+          setTimeout(function () {
+            copyLabel.textContent = 'Copy Email Address';
+          }, 2200);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
