@@ -70,8 +70,7 @@ export const PROFILE = {
   roleHeadline: "Hi, I'm Jibrilian Wulsa Ariswanto. Backend & Full-Stack Developer.",
   heroSummary:
     'Software Engineering student at Universitas Gadjah Mada building secure, high-performance web applications with Laravel, Livewire, and PostgreSQL—with a strong focus on cybersecurity.',
-  portraitUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrChMQ09ZbQ7qJztI1ikYL3Mq5_yopjzhJEsAdDEA2HheasCTjaLNepKuCDJh2wbNHZelmd6T0TYst9td5wIFpKWa-hMJDGcMFIagzIDcpsGVL3iZA-IUKTsvjOXnulm9ejb2HgQZcWSr3uqXylIXvN2SQZmf-xT2iKL-dCuVt6KBGRKCHX9Ke77qJbRXZ2iQ6NlLX8UnfVc8mYeXzKD-fz0nrVQIiU_QJDs7yoXgLH7_ZMFfYCHrfiZuKU',
+  portraitUrl: 'assets/aistudio/screen_b6727413.jpeg',
   portraitAlt: 'Portrait of Jibrilian Wulsa Ariswanto smiling',
   email: 'jibrilianwa@gmail.com',
   linkedinUrl: 'https://linkedin.com/in/jibrilianwulsa',
@@ -158,8 +157,7 @@ export const PROJECTS: PortfolioProject[] = [
       'End-to-end school platform with RBAC, SPP tuition tracking, and real-time analytics using Laravel, Livewire 3, Alpine.js & PostgreSQL.',
     timelineShort: 'Mar – Jul 2026',
     techShort: 'Laravel · Livewire 3 · PostgreSQL',
-    coverImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDUHIh-foUMucacsXSRoiX03-oyOGqcAHxpbZ-qRj6whjG8txB3DGjmuZ7OXM4wZ1a_j_dsDBnhMDvYnk1B7c8iKzv1ur1rRb0XT5wRaaN1yXy1vCosY2odIruIM9Y9hiQ_RmIxGTm-0Xt-SCNnID53x26-ZIT22iwlGApW-YxZ5lbaQTnhQrpDGiiyhb_L0EFP7777PJuGys57AT25HPyR2o3oC3qKs9bUtmpSt3gXbeiwGUuz4tn41A',
+    coverImage: 'assets/aistudio/screen_daafcc56.png',
     coverAlt: 'EduPortal School Management System principal dashboard',
     subtitle: 'Full-Stack TALL Application & RBAC Architecture',
     stats: [
@@ -186,24 +184,21 @@ export const PROJECTS: PortfolioProject[] = [
       'Key academic and administrative modules built for teachers, staff, and school principals.',
     gallery: [
       {
-        imageUrl:
-          'https://lh3.googleusercontent.com/aida/ALJJyrDrfJesR1ND_LMBOHwN4Ry0DzKVvhYoCmYBRe-ViLItGstoBRCigFWeTAx_7UAjPIDy0uPgT_eP8Et05qL7fmIXWEnAXVZtrhdjPC2mPxjjG5-2S366917gyLzLBdD9JNqBpJNaCRl0IJsNsVrmUt5FYQ3ZV0sl0X-1l6ULgMS6czqWhsOat0W2L8ls6P_ouLgZHn4b90gpp2JDY6CZmALd-9lZZkhYdrA5a-yy8SFqgxwDqrkhf8-CaFU',
+        imageUrl: 'assets/aistudio/screen_1ac1ffe9.png',
         alt: 'EduPortal Student Grading and Assessment module with PDF and Excel export',
         title: 'Student Grading & Reports',
         caption:
           'Multi-filter assessment tracking with input progress bars and one-click PDF and Excel exports.',
       },
       {
-        imageUrl:
-          'https://lh3.googleusercontent.com/aida/ALJJyrCdP4hxAMMMsQ_c-j_7MqQ2jY0ZaVP0vhE_JJTzrOEhAmlh99k-PnwuBlvCQS5RiF739prsd5v6b8HUiIPxLMzJCKWen84PY7y-D8DSMHzuXuLsWhoYyyOHHVyxN9aZKOemcZEAZlNNiKJ1znpSdkR3HdmSIb9VkHjoF1IO9wAScx7UpAMSIg2oaw6mfkBtqpPq_MnfD9qiCnk0fRl2cGrZtK5tG8rtHtGFtyx-Blifg2xBm7UvOrsMDSo',
+        imageUrl: 'assets/aistudio/screen_858b9dae.png',
         alt: 'EduPortal Class Schedule Detail view with day-by-day tabs',
         title: 'Class Schedule Management',
         caption:
           'Day-by-day timetable builder linking classes, homeroom rooms, subjects, and teachers.',
       },
       {
-        imageUrl:
-          'https://lh3.googleusercontent.com/aida/ALJJyrCIGJz-z6V6faAYad7wIvB7RzshJ8HHLNl5bLqOvdsNbFRuUkeRFi5JkhtcZtk2ZB9clVMjwlrZ4tI1HyFEcsDOYodBoVUPR3Z0k5WVB38G7sL3LFjTs4kt-Fmp_lpAVcdN0pcoDsrUmHLPBR8qA6bhW3CBzblMB1f6lSDHMnV182QnAlW6grHx71SP1cBiRLA2rhhUIsUnBlMCsZBP0V-oqnYtvWMztc6iifHDBje1oPSMZEiXH5MjUmU',
+        imageUrl: 'assets/aistudio/screen_8bc3cc2f.png',
         alt: 'EduPortal Student Profile and Guardian Records screen',
         title: 'Student & Guardian Records',
         caption:
@@ -226,8 +221,7 @@ export const PROJECTS: PortfolioProject[] = [
       'Retail POS and inventory system with daily gold pricing, audit log integration, expense tracking, and DomPDF reporting.',
     timelineShort: 'Dec 2025 – Feb 2026',
     techShort: 'Laravel · Blade · MySQL',
-    coverImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDIkORF09UZO2emPvya8f3SiX3wiHTRvRqqlrTfVF1HC59Lx0ZUuGjdslGiNh0qqxXpz0gyAXfw_9C7mODGPNZLhzjXA3jEgpt7RrEecPSvnX4LKjmmvROa3e8HnFm2zMd1rCqpLKjbrwN4qyXsehOW6UKJuhnuz4-dK9JKRwK6kxHknSIDr35Dc-Rb3JQlaHsxf1xJag3ZomOKTMEVEhpCYIbDjOG2SwQqkn6IwhTRQiveA_v4v0aEFpM',
+    coverImage: 'assets/aistudio/screen_37388af4.png',
     coverAlt: 'Gold POS System dashboard',
     subtitle: 'Retail Point-of-Sale, Inventory & Audit Log Platform',
     stats: [
@@ -265,8 +259,7 @@ export const PROJECTS: PortfolioProject[] = [
       'Engineered the PHP & Laravel backend infrastructure, REST API endpoints, and technical documentation for a health-fact social platform.',
     timelineShort: 'Feb – May 2025',
     techShort: 'PHP · Laravel · REST API',
-    coverImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCSyZeMBMZmobSs7UMkmtqbm4qs88X1Y4yk-RjsKtOEtPqWhK0zrJ66UKhhk-O_Y4rolpxJy0GZ5daYYOmY5p72y5I_-k-429koKQu4V1au5LRZzsBOOZSPp8Ajp7tpm9aXZq82-G7TDRP0bVc5gOi3aqSpfMuTA0OqizbR9hP1HPjyXnERkOuekdhOyXTfJJ_9wUGV-sqz5OX6NL1y7H0XFedNcQM5BVlg4FLqH2miAERayRHCQvNdptw',
+    coverImage: 'assets/aistudio/screen_fc1e66a7.png',
     coverAlt: 'MeLi health literacy and social platform landing page',
     subtitle: 'Backend Infrastructure, REST APIs & Technical Documentation',
     stats: [
